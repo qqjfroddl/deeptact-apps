@@ -318,5 +318,16 @@
     "pinned": true,
     "url": "https://deeptact-apps.vercel.app/romans-quiz/",
     "description": "성경 퀴즈 대회 준비용 — 로마서 40문제를 직접 입력해 자동 채점·틀린 문제만 다시, 예수 그리스도에 관한 말씀 15구절을 단계별 가리기·써서 맞춰 보기·듣기로 암송. 기록은 폰에 저장"
+  },
+  {
+    "repo": "ui-terms",
+    "external": true,
+    "code": "UITERM",
+    "name": "UI용어 모음집",
+    "category": "참고 자료",
+    "status": "live",
+    "pinned": false,
+    "url": "https://ui-terms.studiojason.co/?t=1",
+    "description": "화면에 보이는 모습 그대로 검색하면 UI 요소의 정확한 이름·예시 화면·AI 프롬프트를 알려 주는 UI 용어 524개 사전 — UI 학습·바이브코딩 지시문 작성용. 외부 제작(studiojason)"
   }
 ]
