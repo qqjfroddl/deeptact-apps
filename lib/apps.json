@@ -329,5 +329,16 @@
     "pinned": false,
     "url": "https://ui-terms.studiojason.co/?t=1",
     "description": "화면에 보이는 모습 그대로 검색하면 UI 요소의 정확한 이름·예시 화면·AI 프롬프트를 알려 주는 UI 용어 524개 사전 — UI 학습·바이브코딩 지시문 작성용. 외부 제작(studiojason)"
+  },
+  {
+    "category": "실무 도구",
+    "code": "MIN",
+    "description": "회의 녹화·음성 파일을 올리면 시간대별 회의록과 자막(TXT·SRT)으로 바꿔 주는 변환 스튜디오 — 한국어·영어·일본어, 기본/정밀 모드, GB 단위 대용량 지원. 외부 제작(레퍼런스HRD)",
+    "external": true,
+    "name": "Minute · 회의 변환 스튜디오",
+    "pinned": false,
+    "repo": "minute-transcription-studio",
+    "status": "live",
+    "url": "https://minute-transcription-studio.vercel.app/"
   }
 ]
