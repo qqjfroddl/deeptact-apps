@@ -1,0 +1,11 @@
+// 클라우드플레어 Workers 설정 (버셀에서 이전). 비밀값은 여기 쓰지 않는다
+{
+  "name": "deeptact-apps",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./out"
+  },
+  "observability": {
+    "enabled": true
+  }
+}

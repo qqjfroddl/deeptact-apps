@@ -66,7 +66,8 @@ export async function getStaticProps() {
 
   return {
     props: { apps },
-    revalidate: 3600, // 1시간마다 재생성
+    // 1시간마다 재생성 — 정적 내보내기(클라우드플레어)는 재생성을 지원하지 않아 뺀다
+    ...(process.env.CF_BUILD ? {} : { revalidate: 3600 }),
   };
 }
 

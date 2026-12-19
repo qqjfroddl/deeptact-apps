@@ -6,6 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
+    "cf:build": "CF_BUILD=1 next build",
+    "cf:deploy": "npm run cf:build && npx wrangler@4 deploy",
     "verify:html-editor": "node scripts/verify-html-editor.mjs"
   },
   "dependencies": {
